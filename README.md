@@ -8,6 +8,9 @@ I have practical training experience in SOC operations, security monitoring, ale
 
 Currently expanding my knowledge of SOC Level 2 operations, SIEM analysis, and Cyber Threat Intelligence.
 
+[![LinkedIn: Abdelrahman Mokbel](https://img.shields.io/badge/LinkedIn-Abdelrahman%20Mokbel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mokbel1)
+[![GitHub: mokbel0](https://img.shields.io/badge/GitHub-mokbel0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mokbel0)
+
 ---
 
 ## About Me
@@ -83,8 +86,8 @@ A collaborative project focused on threat intelligence research and infrastructu
 
 ## Connect With Me
 
-[![LinkedIn: Abdelrahman Mokbel](https://img.shields.io/badge/LinkedIn-Abdelrahman%20Mokbel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mokbel1)
-[![GitHub: mokbel0](https://img.shields.io/badge/GitHub-mokbel0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mokbel0)
+- **LinkedIn:** [Abdelrahman Mokbel](https://www.linkedin.com/in/abdelrahman-mokbel1)
+- **GitHub:** [@mokbel0](https://github.com/mokbel0)
 
 ---
 
